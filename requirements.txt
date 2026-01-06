@@ -1,0 +1,35 @@
+# Core Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# LLM and AI
+groq
+langgraph
+langchain-core
+langchain-community
+
+# Vector Store and Embeddings
+qdrant-client
+langchain-qdrant
+requests
+langchain-huggingface
+sentence-transformers
+datasets
+
+# MCP
+fastmcp
+
+# Accessibility Testing
+playwright
+axe-playwright-python
+
+# Utilities
+httpx
+python-multipart
+jinja2
+
+#ui
+streamlit
